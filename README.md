@@ -11,3 +11,8 @@ A lightweight **Manifest V3** browser extension for Chromium-based browsers that
 1. Clone this repository:
    ```bash
    git clone [https://github.com/ropecasa/chineseTranslationScript.git](https://github.com/ropecasa/chineseTranslationScript.git)
+2.Open chrome://extensions/ (or your Chromium browser's extensions page) and enable Developer mode.
+
+3.Click Load unpacked and select the project directory.
+
+4.Open the extension popup and enter your session API key to start live captioning.
